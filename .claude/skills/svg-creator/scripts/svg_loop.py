@@ -156,6 +156,10 @@ def cmd_reset():
     print("State reset. Ready for new SVG.")
 
 if __name__ == "__main__":
+    import sys as _sys  # Windows consoles default to cp1252; print Chinese/symbols safely
+    for _stream in (_sys.stdout, _sys.stderr):
+        if hasattr(_stream, "reconfigure"):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     if len(sys.argv) < 2:
         print(__doc__)
         sys.exit(1)
