@@ -1655,6 +1655,10 @@ def _detect_page_type(context: str, style_results: list) -> str:
 
 # ============ CLI SUPPORT ============
 if __name__ == "__main__":
+    import sys as _sys  # Windows consoles default to cp1252; print Chinese/symbols safely
+    for _stream in (_sys.stdout, _sys.stderr):
+        if hasattr(_stream, "reconfigure"):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     import argparse
 
     parser = argparse.ArgumentParser(description="Generate Design System")

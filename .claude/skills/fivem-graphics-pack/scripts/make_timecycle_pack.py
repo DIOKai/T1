@@ -183,4 +183,8 @@ Server-side graphics pack: every player gets it automatically, no client install
 
 
 if __name__ == '__main__':
+    import sys as _sys  # Windows consoles default to cp1252; print Chinese/symbols safely
+    for _stream in (_sys.stdout, _sys.stderr):
+        if hasattr(_stream, "reconfigure"):
+            _stream.reconfigure(encoding="utf-8", errors="replace")
     main()
