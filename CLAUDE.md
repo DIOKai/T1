@@ -139,3 +139,7 @@ GTA V / FiveM 资料库插件。回答游戏资料相关的问题（原版车规
 - 土木技能（都要先问；结果是初步分析，不代替工程师签核）：测量点检查 `civil-survey-qc`、竣工对比 `civil-as-built-check`、土方和场地 `civil-site-earthworks`、道路排水 `civil-road-drainage`、结构有限元 `civil-structural-fem`（FreeCAD FEM + CalculiX）、材料试验记录 `civil-material-test-tracker`、4D 施工排程 `civil-construction-4d`。
 - 在 Blender 的免费 Bonsai 插件里建 IFC 模型用 `bonsai-project-setup` → `bonsai-walls`、`bonsai-openings`、`bonsai-stairs`、`bonsai-roofs`、`bonsai-spaces-grid` → `bonsai-drawings` 出平面、剖面、立面图（经 `blender` MCP，先问）。`freecad` 和 `ifc` MCP 的用法见 `freecad-mcp`、`ifc-mcp` 技能。
 - 用户**有 Autodesk 会员**，AutoCAD、Civil 3D、Revit、InfraWorks、Navisworks、Vehicle Tracking、Robot Structural Analysis 都可以用，也可以推荐基于它们的工具（如 `autocad` MCP）；在用户电脑上操作这些软件前照样先问。要另外付费的部分（Autodesk 云端额度、APS Design Automation 等）仍照「不用付费」的规则。ETABS 不在会员里，仍不推荐。（2026-10-19 用户说「Autodesk 我有会员」）
+
+## 中文小说完整创作（2026-12-13）
+
+用户要从创意和大纲开始写整部中文小说、逐章写作或断点续写时，以 `chinese-novelist` 为主，先读它的 `references/local-integration.md`。只使用当前助手及已有订阅，不配置或使用付费 API、中转站、密钥；默认串行写作和修复，不自动启动书房或派子代理。用户指定只写一章、只改局部、暂停或保留原剧情时照做。Codex 与 Claude Code 共用同一技能；Node 校验无需安装依赖，项目校验会回写授权作品的写作计划。局部场景、战斗、心理和对白技巧仍以 `novel-writing` 为主；只诊断大纲结构用 `story-structure-architect`，人物弧线与对白按需配合 `character-arc`、`dialogue`，不重复加载整套。
