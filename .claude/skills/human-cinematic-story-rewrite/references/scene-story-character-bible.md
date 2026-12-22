@@ -159,7 +159,7 @@
 
 这套方法的经典出处（用于核对概念与找例子，非必须逐条引用）：
 
-- 客观对应物：T.S. Eliot，“Hamlet and His Problems”（1919）。[archive.org 引文](https://archive.org/stream/trueprinciplesof00pugiuoft/trueprinciplesof00pugiuoft_djvu.txt)；[Hungaricana 解读](https://library.hungaricana.hu/en/view/SarospatakiFuzetek_2013/?pg=69&layout=s)。
+- 客观对应物：T.S. Eliot，“Hamlet and His Problems”（1919，收入《The Sacred Wood》1920）。[Wikisource 全文](https://en.wikisource.org/wiki/The_Sacred_Wood/Hamlet_and_His_Problems)。
 - 移情（pathetic fallacy）：John Ruskin，《Modern Painters》。[Fraser's Magazine 引文](https://books.google.com.sv/books?id=IPE_CFbdTDkC&pg=PA658)。
 - 场景即人物：《The Big Two-Hearted River》《Hills Like White Elephants》。[Setting as a Reflection of Character, University of Oregon](https://scholarsbank.uoregon.edu/server/api/core/bitstreams/e068ee2c-919e-4383-9b5b-f73808276be5/content)。
 - 契诃夫的枪与场景的铺垫/兑现：[Jane Friedman, Writing Scenes: Setup and Payoff](https://janefriedman.com/writing-scenes-setup-payoff/)。
